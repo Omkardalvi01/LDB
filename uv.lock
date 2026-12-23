@@ -1,0 +1,23 @@
+version = 1
+revision = 3
+requires-python = ">=3.10"
+
+[[package]]
+name = "ldb"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "redblacktree" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "redblacktree", specifier = ">=1.0.3" }]
+
+[[package]]
+name = "redblacktree"
+version = "1.0.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/23/9f/af23d94bd2cd6476a727a02470573c7aef982902e5b77a73249dd7d5969c/redblacktree-1.0.3.tar.gz", hash = "sha256:2382b63cc221786f7d4fba136e828d1071fe694e7c8aac8363dd50433df6c536", size = 9304, upload-time = "2025-07-21T17:56:10.637Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/0f/95/dde2eeb0fef6ff5b802d9e5efa4a341a05d843238fdfe88014cc176f88a9/redblacktree-1.0.3-py3-none-any.whl", hash = "sha256:abef057278fa3bee3f6468cca76ab1de91248e5e1005f03c9a542465898986be", size = 8776, upload-time = "2025-07-21T17:56:09.678Z" },
+]

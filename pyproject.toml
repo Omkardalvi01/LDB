@@ -1,0 +1,8 @@
+[project]
+name = "ldb"
+version = "0.1.0"
+description = "A small log-structured database experiment"
+requires-python = ">=3.10"
+dependencies = [
+    "redblacktree>=1.0.3",
+]
